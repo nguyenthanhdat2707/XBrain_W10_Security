@@ -1,0 +1,5 @@
+aws_region         = "us-east-1"
+project_slug       = "tdat-w10-macie"
+environment        = "lab"
+notification_email = "your.email@example.com"
+enable_force_destroy = true
