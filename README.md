@@ -57,13 +57,10 @@ If the last command does not work, open the Macie console URL from `terraform ou
 
 ## Evidence To Capture
 
-Use `evidence-template.md` for the final report. Recommended screenshots:
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/cd8a6c49-7fdb-479d-a32a-9b983a98ffcc" />
 
-- Terraform apply output showing created resources
-- S3 bucket with the three uploaded sample objects
-- Macie classification job status
-- Macie findings page
-- SNS confirmation or alert email
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/e0fa395d-1336-44fa-968e-80294667f1fb" />
+
 
 ## Cleanup
 
